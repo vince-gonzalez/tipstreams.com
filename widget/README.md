@@ -1,5 +1,11 @@
 # @f-keys/tip-widget — `<tip-stream>`
 
+[![npm](https://img.shields.io/npm/v/@f-keys/tip-widget)](https://www.npmjs.com/package/@f-keys/tip-widget)
+[![license](https://img.shields.io/npm/l/@f-keys/tip-widget)](./LICENSE)
+![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+![gzip](https://img.shields.io/badge/gzip-~15%20kB-blue)
+![network calls](https://img.shields.io/badge/network%20calls-0-brightgreen)
+
 **An embeddable, multi-method tip QR web component for streamers and creators.** One `<script>` tag, zero dependencies, nothing leaves the browser. It renders a branded, scannable QR + method picker that deep-links straight to **your own** wallets and payment links — crypto (Bitcoin, Ethereum, Dogecoin, Solana, and more via BIP-21) plus PayPal, Cash App, Venmo, and Ko-fi.
 
 No account. No custody. No platform fee. The widget never touches money — it just points supporters at destinations you control.

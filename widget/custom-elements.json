@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "README.md",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "tip-stream.js",
+      "description": "Registers the <tip-stream> custom element. Zero dependencies, no network requests.",
+      "declarations": [
+        {
+          "kind": "class",
+          "customElement": true,
+          "tagName": "tip-stream",
+          "name": "TipStream",
+          "superclass": { "name": "HTMLElement" },
+          "description": "An embeddable multi-method tip QR web component. Reads an inline JSON config (an application/json child <script>) listing payment methods, then renders a branded, scannable QR plus a method picker that deep-links to the creator's own wallets and payment links — crypto via BIP-21 (bitcoin, ethereum, litecoin, dogecoin, bitcoincash, monero, solana) and fiat links (PayPal, Cash App, Venmo, Ko-fi, or any custom URL). No account, no custody, no platform fee; nothing leaves the browser.",
+          "attributes": [
+            {
+              "name": "name",
+              "description": "Creator handle shown in the card header (e.g. \"@you\").",
+              "type": { "text": "string" }
+            },
+            {
+              "name": "heading",
+              "description": "Card title.",
+              "type": { "text": "string" },
+              "default": "Tip me"
+            },
+            {
+              "name": "accent",
+              "description": "Brand/accent color, any CSS color value.",
+              "type": { "text": "string" },
+              "default": "#f7931a"
+            },
+            {
+              "name": "theme",
+              "description": "Color theme.",
+              "type": { "text": "\"dark\" | \"light\"" },
+              "default": "dark"
+            }
+          ],
+          "events": [
+            {
+              "name": "tip-select",
+              "description": "Fired when a payment method is selected (and on first render). detail: { method, uri } where uri is the deep link encoded in the QR.",
+              "type": { "text": "CustomEvent" }
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "tip-stream",
+          "declaration": { "name": "TipStream", "module": "tip-stream.js" }
+        }
+      ]
+    }
+  ]
+}

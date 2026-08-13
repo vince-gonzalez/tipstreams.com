@@ -1,0 +1,11 @@
+name = "tipstreams-p"
+main = "src/index.js"
+compatibility_date = "2026-08-01"
+
+# Run this Worker only on the tip-page path, for both apex and www.
+# Requires the tipstreams.com zone to be on this Cloudflare account
+# (it is — the site is already proxied through Cloudflare).
+routes = [
+  { pattern = "tipstreams.com/p/*",     zone_name = "tipstreams.com" },
+  { pattern = "www.tipstreams.com/p/*", zone_name = "tipstreams.com" }
+]

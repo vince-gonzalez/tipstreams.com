@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>tip-stream — plain HTML example</title>
+</head>
+<body style="background:#0b0e12;display:grid;place-items:center;min-height:100vh;margin:0;">
+
+  <!-- 1) Load the widget once (from the CDN or your own host). -->
+  <script src="https://tipstreams.com/widget/tip-stream.js"></script>
+
+  <!-- 2) Drop a <tip-stream> anywhere, with YOUR real destinations. -->
+  <tip-stream name="@you" accent="#f7931a" theme="dark">
+    <script type="application/json">
+    {
+      "heading": "Support the stream",
+      "methods": [
+        { "type": "bitcoin",  "address": "YOUR_BTC_ADDRESS" },
+        { "type": "ethereum", "address": "YOUR_ETH_ADDRESS" },
+        { "type": "dogecoin", "address": "YOUR_DOGE_ADDRESS" },
+        { "type": "paypal",   "handle": "yourname" },
+        { "type": "cashapp",  "handle": "$yourtag" },
+        { "type": "kofi",     "label": "Ko-fi", "url": "https://ko-fi.com/you" }
+      ]
+    }
+    </script>
+  </tip-stream>
+
+  <!-- Optional: react to method changes on the host page. -->
+  <script>
+    document.querySelector("tip-stream").addEventListener("tip-select", function (e) {
+      console.log("selected:", e.detail.uri);
+    });
+  </script>
+</body>
+</html>

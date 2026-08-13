@@ -143,6 +143,26 @@
 
   TipStream.prototype.connectedCallback = function () {
     if (this._mounted) return;
+    var self = this;
+    // The inline JSON config is a child element. If our defining <script> ran
+    // BEFORE this element in the markup, connectedCallback can fire mid-parse —
+    // before that child exists. Wait for it rather than erroring, so the widget
+    // works no matter where the <script> tag is pasted.
+    function ready() {
+      return self.querySelector('script[type="application/json"]') || document.readyState !== "loading";
+    }
+    if (ready()) { self._init(); return; }
+    var obs = new MutationObserver(function () {
+      if (ready()) { obs.disconnect(); self._init(); }
+    });
+    obs.observe(self, { childList: true });
+    document.addEventListener("DOMContentLoaded", function () {
+      obs.disconnect(); self._init();
+    }, { once: true });
+  };
+
+  TipStream.prototype._init = function () {
+    if (this._mounted) return;
     this._mounted = true;
     this.STATE = { methods: [], active: 0, name: "", heading: "Tip me", theme: "dark", accent: "#f7931a" };
     if (!this.shadowRoot) this.attachShadow({ mode: "open" });

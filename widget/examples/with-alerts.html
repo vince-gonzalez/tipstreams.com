@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>tip-stream + live alerts</title>
+</head>
+<body style="background:#0b0e12;color:#f0f4f8;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;gap:20px;">
+
+  <!-- core widget (zero network) -->
+  <script src="../tip-stream.js"></script>
+  <!-- optional alert add-on (loads only because we want alerts) -->
+  <script src="../tip-alert.js"></script>
+
+  <tip-stream id="jar" name="@you" accent="#f7931a" theme="dark">
+    <script type="application/json">
+    { "heading": "Support the stream",
+      "methods": [
+        { "type": "bitcoin", "address": "bc1qexampleexampleexampleexampleexampl0" },
+        { "type": "cashapp", "handle": "$yourtag" } ] }
+    </script>
+  </tip-stream>
+
+  <div style="display:flex;gap:10px;">
+    <button id="sim" style="padding:10px 16px;border-radius:10px;border:1px solid #f7931a;background:#161c24;color:#f0f4f8;cursor:pointer;font-size:14px;">
+      Simulate a tip (no crypto)
+    </button>
+  </div>
+
+  <p style="max-width:360px;text-align:center;font-size:12px;color:#8a94a2;line-height:1.5;">
+    The <b>Simulate</b> button proves the alert overlay with no network. To watch a real
+    Bitcoin address, uncomment the <code>TipAlert.watch(...)</code> call below and use your
+    own address — that part polls a public block explorer (blockstream.info), not an F-Keys
+    server. Verify it by sending yourself a tiny amount and confirming the overlay fires.
+  </p>
+
+  <script>
+    // 1) Demo alert — verifiable right now, no crypto, no network.
+    document.getElementById("sim").addEventListener("click", function () {
+      TipAlert.test({ name: "@viewer", amount: "0.0005 BTC", accent: "#f7931a" });
+    });
+
+    // 2) EXPERIMENTAL live watch — uncomment with YOUR address to try it for real:
+    // TipAlert.watch({
+    //   chain: "bitcoin",
+    //   address: "YOUR_REAL_BTC_ADDRESS",
+    //   name: "@you",
+    //   accent: "#f7931a",
+    //   onTip: function (t) { console.log("tip landed:", t); /* play a sound here */ }
+    // });
+
+    // 3) Anything on the page can react to a tip (sound, confetti, OBS):
+    window.addEventListener("tip-received", function (e) {
+      console.log("tip-received event:", e.detail);
+    });
+  </script>
+</body>
+</html>

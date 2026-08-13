@@ -128,12 +128,12 @@
   --border-hi:rgba(255,255,255,0.12);
   --text:     #f0f4f8;
   --text-2:   #aebccb;
-  --text-3:   #7a8b9c;
+  --text-3:   #b6c4d2;
   --accent:   #f7931a;
   --accent-dim: rgba(247,147,26,0.12);
   --accent-glow: rgba(247,147,26,0.2);
   --success:  #22c55e;
-  --danger:   #ef4444;
+  --danger:   #ff8087;
   --font:      'DM Sans', sans-serif;
   --font-mono: 'DM Mono', monospace;
   --r-sm: 6px;
@@ -209,16 +209,16 @@ input, textarea, select {
 }
 .view-tab .vt-num {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: var(--text-3);
 }
 .view-tab.active .vt-num { color: var(--accent); }
 .view-tab .vt-title { font-size: 15px; font-weight: 700; color: var(--text); }
-.view-tab .vt-sub { font-size: 11px; line-height: 1.4; color: var(--text-2); }
+.view-tab .vt-sub { font-size: 12px; line-height: 1.4; color: var(--text-2); }
 .view-switch-caption {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--text-3);
   letter-spacing: 1px;
   margin-bottom: 22px;
@@ -293,7 +293,7 @@ header {
 .header-right { display: flex; align-items: center; gap: 16px; }
 
 .version-pill {
-  font-size: 10px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   color: var(--text-3); border: 1px solid var(--border);
   padding: 4px 10px; border-radius: 20px; letter-spacing: 1px;
 }
@@ -314,7 +314,7 @@ header {
 }
 .hero-eyebrow {
   display: inline-flex; align-items: center; gap: 6px;
-  font-size: 11px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   color: var(--accent); letter-spacing: 2px; text-transform: uppercase;
   margin-bottom: 16px;
   background: var(--accent-dim); border: 1px solid rgba(247,147,26,0.2);
@@ -347,8 +347,8 @@ html.cb-mode {
   --accent:      #56B4E9;  /* sky blue — distinguishable across all CVD types */
   --accent-dim:  rgba(86,180,233,0.14);
   --accent-glow: rgba(86,180,233,0.28);
-  --success:     #009E73;  /* bluish green */
-  --danger:      #D55E00;  /* vermillion */
+  --success:     #3DDCA8;  /* bluish green */
+  --danger:      #FF8C42;  /* vermillion */
 }
 .cb-toggle {
   position: fixed; left: 18px; bottom: 18px; z-index: 90;
@@ -467,7 +467,7 @@ html.cb-mode .cb-toggle { border-color: var(--accent); color: var(--accent); bac
 .lane-list strong {
   color: var(--text);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
@@ -539,7 +539,7 @@ html.cb-mode .cb-toggle { border-color: var(--accent); color: var(--accent); bac
 .card + .card { margin-top: 16px; }
 
 .card-label {
-  font-size: 10px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   letter-spacing: 2px; text-transform: uppercase;
   color: var(--text-3); margin-bottom: 18px;
   display: flex; align-items: center; gap: 10px;
@@ -571,35 +571,35 @@ html.cb-mode .cb-toggle { border-color: var(--accent); color: var(--accent); bac
   display: flex; align-items: center; justify-content: center;
   font-size: 18px; font-weight: 700; font-family: var(--font-mono); flex-shrink: 0;
 }
-.chain-ticker { font-size: 10px; font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.5px; color: var(--text-2); }
+.chain-ticker { font-size: 12px; font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.5px; color: var(--text-2); }
 .chain-tile.active .chain-ticker { color: var(--accent); }
 
-.icon-btc  { background: rgba(247,147,26,0.12); color: #f7931a; }
-.icon-eth  { background: rgba(98,126,234,0.12);  color: #627eea; }
-.icon-doge { background: rgba(195,165,0,0.12);   color: #c3a500; }
+.icon-btc  { background: rgba(247,147,26,0.12); color: #ffab45; }
+.icon-eth  { background: rgba(98,126,234,0.12);  color: #aebef9; }
+.icon-doge { background: rgba(195,165,0,0.12);   color: #e3c53f; }
 .icon-ltc  { background: rgba(190,190,190,0.12); color: #bebebe; }
 .icon-sol  { background: rgba(20,241,149,0.12);  color: #14f195; }
-.icon-xmr  { background: rgba(255,100,0,0.12);   color: #ff6400; }
-.icon-trx  { background: rgba(255,0,0,0.12);     color: #ef0027; }
+.icon-xmr  { background: rgba(255,100,0,0.12);   color: #ffa876; }
+.icon-trx  { background: rgba(255,0,0,0.12);     color: #ff9dab; }
 .icon-bnb  { background: rgba(240,185,11,0.12);  color: #f0b90b; }
-.icon-paypal  { background: rgba(0,120,210,0.12);   color: #0078d2; }
+.icon-paypal  { background: rgba(0,120,210,0.12);   color: #5cb0f2; }
 .icon-cashapp { background: rgba(0,210,110,0.12);   color: #00d26a; }
-.icon-venmo   { background: rgba(0,140,230,0.12);   color: #008ceb; }
-.icon-kofi    { background: rgba(255,94,91,0.12);   color: #ff5e5b; }
-.icon-patreon { background: rgba(255,66,77,0.12);   color: #ff424d; }
-.icon-stripe  { background: rgba(99,91,255,0.12);   color: #635bff; }
+.icon-venmo   { background: rgba(0,140,230,0.12);   color: #5cb8f7; }
+.icon-kofi    { background: rgba(255,94,91,0.12);   color: #ff8a88; }
+.icon-patreon { background: rgba(255,66,77,0.12);   color: #ff8087; }
+.icon-stripe  { background: rgba(99,91,255,0.12);   color: #a29dff; }
 .icon-bmac    { background: rgba(255,213,0,0.12);   color: #ffdd00; }
 .icon-libera  { background: rgba(248,187,0,0.12);   color: #f8bb00; }
 .icon-github  { background: rgba(240,240,240,0.08); color: #e0e0e0; }
 .icon-applepay { background: rgba(255,255,255,0.08); color: #f0f0f0; }
-.icon-gpay     { background: rgba(66,133,244,0.12);  color: #4285f4; }
+.icon-gpay     { background: rgba(66,133,244,0.12);  color: #8ab6f9; }
 
 /* ============================================================ FORM ELEMENTS */
 .field { margin-bottom: 16px; }
 .field:last-child { margin-bottom: 0; }
 
 .field-label {
-  display: block; font-size: 11px; font-weight: 500;
+  display: block; font-size: 12px; font-weight: 500;
   letter-spacing: 0.5px; text-transform: uppercase;
   color: var(--text-3); margin-bottom: 7px;
 }
@@ -632,7 +632,7 @@ html.cb-mode .cb-toggle { border-color: var(--accent); color: var(--accent); bac
   transform: translateY(-50%); font-size: 14px; pointer-events: none;
 }
 
-.field-hint { font-size: 11px; color: var(--text-3); margin-top: 5px; line-height: 1.5; }
+.field-hint { font-size: 12px; color: var(--text-3); margin-top: 5px; line-height: 1.5; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
 input[type="number"]::-webkit-inner-spin-button,
@@ -644,12 +644,12 @@ input[type="number"] { -moz-appearance: textfield; }
 .wheel-group { display: flex; flex-direction: column; gap: 10px; }
 
 .wheel-group-label {
-  font-size: 10px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-3);
   display: flex; align-items: center; justify-content: space-between;
 }
 
-.wheel-hex { font-family: var(--font-mono); font-size: 11px; color: var(--accent); }
+.wheel-hex { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
 
 .wheel-canvas-wrap {
   position: relative; width: 100%; aspect-ratio: 1;
@@ -681,7 +681,7 @@ input[type="number"] { -moz-appearance: textfield; }
 .image-opt-btn {
   background: var(--surface2); border: 1px solid var(--border);
   border-radius: var(--r-sm); padding: 10px; cursor: pointer;
-  text-align: center; font-size: 11px; font-family: var(--font-mono);
+  text-align: center; font-size: 12px; font-family: var(--font-mono);
   letter-spacing: 0.5px; text-transform: uppercase; color: var(--text-3); transition: all 0.15s;
 }
 .image-opt-btn.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
@@ -695,7 +695,7 @@ input[type="number"] { -moz-appearance: textfield; }
 .upload-zone.visible { display: block; }
 .upload-zone:hover { border-color: var(--accent); background: var(--accent-dim); }
 .upload-zone input[type="file"] { position: absolute; opacity: 0; pointer-events: none; }
-.upload-icon { font-size: 22px; margin-bottom: 6px; opacity: 0.5; }
+.upload-icon { font-size: 22px; margin-bottom: 6px; }
 .upload-text { font-size: 12px; color: var(--text-3); line-height: 1.5; }
 
 .image-preview-wrap { display: flex; align-items: center; gap: 12px; margin-top: 12px; display: none; }
@@ -716,7 +716,7 @@ input[type="number"] { -moz-appearance: textfield; }
 }
 
 .image-preview-remove {
-  font-size: 11px; color: var(--danger); cursor: pointer;
+  font-size: 12px; color: var(--danger); cursor: pointer;
   letter-spacing: 0.5px; font-family: var(--font-mono); text-transform: uppercase;
   background: none; border: none; padding: 0;
 }
@@ -738,8 +738,8 @@ input[type="number"] { -moz-appearance: textfield; }
 .size-sq-sm { width: 16px; height: 16px; }
 .size-sq-md { width: 22px; height: 22px; }
 .size-sq-lg { width: 30px; height: 30px; }
-.size-label { font-size: 10px; font-family: var(--font-mono); letter-spacing: 0.5px; text-transform: uppercase; }
-.size-px    { font-size: 9px; color: var(--text-3); }
+.size-label { font-size: 12px; font-family: var(--font-mono); letter-spacing: 0.5px; text-transform: uppercase; }
+.size-px    { font-size: 12px; color: var(--text-3); }
 
 /* ============================================================ PREVIEW COLUMN */
 .preview-col { position: sticky; top: 24px; }
@@ -750,7 +750,7 @@ input[type="number"] { -moz-appearance: textfield; }
 }
 
 .preview-label {
-  font-size: 10px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   letter-spacing: 2px; text-transform: uppercase;
   color: var(--text-3); margin-bottom: 24px;
 }
@@ -776,7 +776,7 @@ input[type="number"] { -moz-appearance: textfield; }
 .placeholder-text { font-size: 12px; line-height: 1.6; }
 
 .qr-chain-label {
-  font-size: 11px; font-family: var(--font-mono); color: var(--text-3);
+  font-size: 12px; font-family: var(--font-mono); color: var(--text-3);
   margin-bottom: 20px; letter-spacing: 0.5px; display: none;
 }
 .qr-chain-label.visible { display: block; }
@@ -784,7 +784,7 @@ input[type="number"] { -moz-appearance: textfield; }
 .action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
 
 .btn {
-  font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 500;
   letter-spacing: 1px; text-transform: uppercase;
   padding: 11px 14px; border-radius: var(--r-sm); border: none;
   cursor: pointer; transition: all 0.15s;
@@ -797,20 +797,20 @@ input[type="number"] { -moz-appearance: textfield; }
 }
 .btn-primary:hover { box-shadow: 0 6px 20px var(--accent-glow); transform: translateY(-1px); filter: brightness(1.08); }
 .btn-primary:active { transform: translateY(0); }
-.btn-primary:disabled { opacity: 0.3; cursor: not-allowed; transform: none; box-shadow: none; }
+.btn-primary:disabled { opacity: 0.9; cursor: not-allowed; transform: none; box-shadow: none; }
 
 .btn-secondary { background: var(--surface2); color: var(--text-2); border: 1px solid var(--border); }
 .btn-secondary:hover { border-color: var(--border-hi); color: var(--text); }
-.btn-secondary:disabled { opacity: 0.3; cursor: not-allowed; }
+.btn-secondary:disabled { opacity: 0.9; cursor: not-allowed; }
 
 .btn-full {
   width: 100%; background: var(--surface2); border: 1px solid var(--border);
-  color: var(--text-3); font-family: var(--font-mono); font-size: 10px;
+  color: var(--text-3); font-family: var(--font-mono); font-size: 12px;
   letter-spacing: 1.5px; text-transform: uppercase;
   padding: 10px; border-radius: var(--r-sm); cursor: pointer; transition: all 0.15s;
 }
 .btn-full:hover { border-color: var(--accent); color: var(--accent); }
-.btn-full:disabled { opacity: 0.3; cursor: not-allowed; }
+.btn-full:disabled { opacity: 0.9; cursor: not-allowed; }
 
 .embed-box {
   display: none; background: var(--surface2); border: 1px solid var(--border);
@@ -819,12 +819,12 @@ input[type="number"] { -moz-appearance: textfield; }
 .embed-box.open { display: block; }
 
 .embed-code {
-  font-family: var(--font-mono); font-size: 10px; color: var(--accent);
+  font-family: var(--font-mono); font-size: 12px; color: var(--accent);
   word-break: break-all; white-space: pre-wrap; line-height: 1.6;
 }
 
 .embed-close {
-  font-size: 10px; font-family: var(--font-mono); color: var(--text-3);
+  font-size: 12px; font-family: var(--font-mono); color: var(--text-3);
   cursor: pointer; text-align: right; margin-top: 6px;
   letter-spacing: 1px; text-transform: uppercase;
 }
@@ -833,7 +833,7 @@ input[type="number"] { -moz-appearance: textfield; }
 /* ── URI copy button ── */
 .uri-copy-btn {
   width: 100%; margin-top: 4px; background: none; border: none;
-  font-size: 10px; font-family: var(--font-mono); letter-spacing: 1px;
+  font-size: 12px; font-family: var(--font-mono); letter-spacing: 1px;
   text-transform: uppercase; color: var(--text-3); cursor: pointer;
   padding: 4px 0; text-align: right; transition: color 0.15s;
 }
@@ -844,16 +844,16 @@ input[type="number"] { -moz-appearance: textfield; }
   margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border);
 }
 .router-url-label {
-  font-size: 10px; font-family: var(--font-mono); letter-spacing: 1.5px;
+  font-size: 12px; font-family: var(--font-mono); letter-spacing: 1.5px;
   text-transform: uppercase; color: var(--text-3); margin-bottom: 6px;
 }
 .router-url-hint {
-  font-size: 9px; letter-spacing: 0; text-transform: none;
-  color: var(--text-3); opacity: 0.6;
+  font-size: 12px; letter-spacing: 0; text-transform: none;
+  color: var(--text-3);
 }
 .router-url-row { display: flex; gap: 6px; align-items: center; }
 .router-url-status {
-  font-size: 10px; font-family: var(--font-mono); color: var(--success);
+  font-size: 12px; font-family: var(--font-mono); color: var(--success);
   margin-top: 4px; min-height: 14px;
 }
 
@@ -862,7 +862,7 @@ input[type="number"] { -moz-appearance: textfield; }
 .uri-preview {
   background: var(--surface2); border: 1px solid var(--border);
   border-radius: var(--r-sm); padding: 10px 14px;
-  font-family: var(--font-mono); font-size: 10px; color: var(--text-3);
+  font-family: var(--font-mono); font-size: 12px; color: var(--text-3);
   word-break: break-all; line-height: 1.6; margin-top: 12px; display: none;
 }
 .uri-preview.visible { display: block; }
@@ -889,9 +889,9 @@ footer {
   display: flex; align-items: center; justify-content: space-between;
   flex-wrap: wrap; gap: 10px;
 }
-.footer-left { font-size: 11px; color: var(--text-3); letter-spacing: 0.3px; }
-.footer-disclaimer { font-size: 10px; color: var(--text-3); opacity: 0.6; flex-basis: 100%; order: 3; margin-top: 6px; line-height: 1.6; }
-.footer-link { font-size: 11px; color: var(--text-3); text-decoration: none; font-family: var(--font-mono); transition: color 0.15s; }
+.footer-left { font-size: 12px; color: var(--text-3); letter-spacing: 0.3px; }
+.footer-disclaimer { font-size: 12px; color: var(--text-3); flex-basis: 100%; order: 3; margin-top: 6px; line-height: 1.6; }
+.footer-link { font-size: 12px; color: var(--text-3); text-decoration: none; font-family: var(--font-mono); transition: color 0.15s; }
 .footer-link:hover { color: var(--accent); }
 
 /* ============================================================ QR TARGET */
@@ -906,7 +906,7 @@ footer {
   border-radius: var(--r-md); padding: 4px; gap: 4px; margin-bottom: 16px;
 }
 .method-tab {
-  flex: 1; font-family: var(--font-mono); font-size: 11px;
+  flex: 1; font-family: var(--font-mono); font-size: 12px;
   letter-spacing: 1px; text-transform: uppercase;
   padding: 9px 12px; border-radius: 7px; border: none;
   cursor: pointer; transition: all 0.15s; background: none; color: var(--text-3);
@@ -935,7 +935,7 @@ footer {
 .accent-trx  { --accent: #ef0027; --accent-dim: rgba(239,0,39,0.1);    --accent-glow: rgba(239,0,39,0.2); }
 .accent-bnb  { --accent: #f0b90b; --accent-dim: rgba(240,185,11,0.1);  --accent-glow: rgba(240,185,11,0.2); }
 
-.logo-load-status { font-size: 10px; font-family: var(--font-mono); margin-top: 6px; letter-spacing: 0.5px; }
+.logo-load-status { font-size: 12px; font-family: var(--font-mono); margin-top: 6px; letter-spacing: 0.5px; }
 .logo-load-status.ok  { color: var(--success); }
 .logo-load-status.err { color: var(--text-3); }
 
@@ -969,7 +969,7 @@ footer {
 .handle-input-wrap .input { padding-left: 28px; }
 
 .handle-status {
-  font-size: 10px; font-family: var(--font-mono); margin-top: 5px;
+  font-size: 12px; font-family: var(--font-mono); margin-top: 5px;
   min-height: 14px; letter-spacing: 0.5px;
 }
 .handle-status.ok      { color: var(--success); }
@@ -980,7 +980,7 @@ footer {
 
 .yp-divider {
   display: flex; align-items: center; gap: 12px;
-  font-size: 10px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   color: var(--text-3); letter-spacing: 1px; text-transform: uppercase;
   margin: 16px 0;
 }
@@ -994,14 +994,14 @@ footer {
   border-radius: var(--r-xl); padding: 24px; position: sticky; top: 24px;
 }
 .yp-preview-label {
-  font-size: 10px; font-family: var(--font-mono); letter-spacing: 2px;
+  font-size: 12px; font-family: var(--font-mono); letter-spacing: 2px;
   text-transform: uppercase; color: var(--text-3); margin-bottom: 16px;
 }
 
 .yp-live-url {
   background: var(--surface2); border: 1px solid var(--border);
   border-radius: var(--r-sm); padding: 10px 14px;
-  font-family: var(--font-mono); font-size: 11px;
+  font-family: var(--font-mono); font-size: 12px;
   color: var(--text-2); word-break: break-all; line-height: 1.5;
   margin-bottom: 12px; display: none;
 }
@@ -1023,7 +1023,7 @@ footer {
 
 /* Logged-in state — sync status */
 .sync-status {
-  font-size: 10px; font-family: var(--font-mono); letter-spacing: 0.5px;
+  font-size: 12px; font-family: var(--font-mono); letter-spacing: 0.5px;
   color: var(--text-3); margin-top: 8px; min-height: 16px; text-align: center;
 }
 .sync-status.saving  { color: var(--accent); }
@@ -1033,7 +1033,7 @@ footer {
 /* Method count badge on save button */
 .method-count-badge {
   background: var(--accent); color: #000;
-  font-size: 9px; font-weight: 700;
+  font-size: 12px; font-weight: 700;
   padding: 1px 5px; border-radius: 8px;
   margin-left: 4px; font-family: var(--font-mono);
 }
@@ -1048,7 +1048,7 @@ footer {
   font-weight: 700; padding: 6px 14px; border-radius: 20px; letter-spacing: -0.2px;
 }
 .yp-logout-btn {
-  margin-left: auto; font-size: 10px; font-family: var(--font-mono);
+  margin-left: auto; font-size: 12px; font-family: var(--font-mono);
   letter-spacing: 1px; text-transform: uppercase; color: var(--text-3);
   background: none; border: none; cursor: pointer; padding: 4px 0;
   transition: color 0.15s;
@@ -1056,7 +1056,7 @@ footer {
 .yp-logout-btn:hover { color: var(--danger); }
 
 .popup-section { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--border); }
-.popup-section-label { font-size: 11px; font-family: var(--font-mono); letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+.popup-section-label { font-size: 12px; font-family: var(--font-mono); letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
 .popup-section-title { font-size: clamp(20px, 3vw, 30px); font-weight: 700; letter-spacing: -0.8px; color: var(--text); margin-bottom: 8px; line-height: 1.1; }
 .popup-section-sub { font-size: 14px; color: var(--text-2); line-height: 1.6; margin-bottom: 32px; max-width: 560px; }
 
@@ -1083,7 +1083,7 @@ footer {
 .popup-method-input {
   background: var(--surface2); border: 1px solid var(--border);
   border-radius: var(--r-sm); padding: 8px 12px;
-  font-family: var(--font-mono); font-size: 11px; color: var(--text);
+  font-family: var(--font-mono); font-size: 12px; color: var(--text);
   outline: none; width: 100%; transition: border-color 0.15s;
 }
 .popup-method-input:focus { border-color: var(--accent); }
@@ -1106,7 +1106,7 @@ footer {
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--r-xl); padding: 24px; position: sticky; top: 24px;
 }
-.popup-preview-label { font-size: 10px; font-family: var(--font-mono); letter-spacing: 2px; text-transform: uppercase; color: var(--text-3); margin-bottom: 16px; }
+.popup-preview-label { font-size: 12px; font-family: var(--font-mono); letter-spacing: 2px; text-transform: uppercase; color: var(--text-3); margin-bottom: 16px; }
 
 .tip-overlay-preview { background: #111418; border-radius: var(--r-lg); padding: 20px; margin-bottom: 16px; min-height: 180px; }
 .overlay-title { font-size: 13px; font-weight: 700; color: var(--text); text-align: center; margin-bottom: 14px; letter-spacing: -0.3px; }
@@ -1119,7 +1119,7 @@ footer {
   display: flex; flex-direction: column; align-items: center; gap: 5px;
 }
 .overlay-method-icon { width: 28px; height: 28px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; font-family: var(--font-mono); }
-.overlay-method-name { font-size: 9px; font-family: var(--font-mono); color: var(--text-3); letter-spacing: 0.5px; text-transform: uppercase; }
+.overlay-method-name { font-size: 12px; font-family: var(--font-mono); color: var(--text-3); letter-spacing: 0.5px; text-transform: uppercase; }
 .overlay-empty { text-align: center; color: var(--text-3); font-size: 12px; padding: 24px; font-style: italic; }
 
 .popup-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
@@ -1186,8 +1186,8 @@ footer {
   width: 20px; height: 20px; border-radius: 4px;
   border: 1px solid rgba(255,255,255,0.1); flex-shrink: 0;
 }
-.color-swatch-label { font-size: 10px; font-family: var(--font-mono); color: var(--text-3); letter-spacing: 0.5px; text-transform: uppercase; }
-.color-swatch-val { font-size: 11px; font-family: var(--font-mono); color: var(--text-2); margin-top: 2px; }
+.color-swatch-label { font-size: 12px; font-family: var(--font-mono); color: var(--text-3); letter-spacing: 0.5px; text-transform: uppercase; }
+.color-swatch-val { font-size: 12px; font-family: var(--font-mono); color: var(--text-2); margin-top: 2px; }
 
 input[type="color"] { position: absolute; opacity: 0; width: 0; height: 0; }
 
@@ -1281,7 +1281,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .studio-overlay-tagline {
-  font-size: 10px; color: rgba(255,255,255,0.5);
+  font-size: 12px; color: rgba(255,255,255,0.92);
   font-family: var(--font-mono); letter-spacing: 1.5px; text-transform: uppercase;
 }
 
@@ -1304,7 +1304,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 .studio-overlay-card.ff-banner .studio-overlay-name { font-size: 15px; margin-bottom: 2px; }
 .studio-overlay-card.ff-banner .studio-overlay-subtext { display: block; }
-.studio-overlay-card.ff-banner .studio-overlay-tagline { font-size: 8px; margin-top: 4px; }
+.studio-overlay-card.ff-banner .studio-overlay-tagline { font-size: 12px; margin-top: 4px; }
 .studio-overlay-card.ff-banner .studio-accent-bar { margin: 6px 0 0; width: 48px; }
 
 .studio-overlay-card.ff-newscast {
@@ -1319,7 +1319,7 @@ input[type="range"]::-webkit-slider-thumb {
   width: 60px; height: 60px; flex-shrink: 0; margin: 0; border-radius: 4px;
 }
 .studio-overlay-card.ff-newscast .studio-overlay-name { font-size: 17px; font-weight: 800; margin-bottom: 2px; letter-spacing: -0.5px; }
-.studio-overlay-card.ff-newscast .studio-overlay-subtext { display: block; font-size: 11px; color: rgba(255,255,255,0.6); }
+.studio-overlay-card.ff-newscast .studio-overlay-subtext { display: block; font-size: 12px; color: rgba(255,255,255,0.92); }
 .studio-overlay-card.ff-newscast .studio-overlay-tagline { display: none; }
 .studio-overlay-card.ff-newscast .studio-accent-bar { display: none; }
 
@@ -1335,9 +1335,9 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 14px;
 }
 .studio-overlay-card.ff-corner .studio-overlay-qr-mount { width: 88px; height: 88px; margin-bottom: 6px; border-radius: 6px; }
-.studio-overlay-card.ff-corner .studio-overlay-name { font-size: 9px; margin-bottom: 1px; }
+.studio-overlay-card.ff-corner .studio-overlay-name { font-size: 12px; margin-bottom: 1px; }
 .studio-overlay-card.ff-corner .studio-overlay-subtext { display: none; }
-.studio-overlay-card.ff-corner .studio-overlay-tagline { font-size: 7px; letter-spacing: 0.8px; }
+.studio-overlay-card.ff-corner .studio-overlay-tagline { font-size: 12px; letter-spacing: 0.8px; }
 .studio-overlay-card.ff-corner .studio-accent-bar { width: 36px; margin-top: 5px; }
 
 .studio-overlay-card.ff-sidepanel {
@@ -1350,8 +1350,8 @@ input[type="range"]::-webkit-slider-thumb {
   background: rgba(0,0,0,0.82);
 }
 .studio-overlay-card.ff-sidepanel .studio-overlay-qr-mount { width: 90px; height: 90px; margin: 0; border-radius: 8px; }
-.studio-overlay-card.ff-sidepanel .studio-overlay-name { font-size: 10px; text-align: center; }
-.studio-overlay-card.ff-sidepanel .studio-overlay-subtext { display: block; font-size: 9px; text-align: center; color: rgba(255,255,255,0.5); }
+.studio-overlay-card.ff-sidepanel .studio-overlay-name { font-size: 12px; text-align: center; }
+.studio-overlay-card.ff-sidepanel .studio-overlay-subtext { display: block; font-size: 12px; text-align: center; color: rgba(255,255,255,0.92); }
 .studio-overlay-card.ff-sidepanel .studio-accent-bar { width: 40px; }
 
 .studio-overlay-card.ff-alertcard {
@@ -1361,11 +1361,11 @@ input[type="range"]::-webkit-slider-thumb {
 }
 .studio-overlay-card.ff-alertcard .studio-overlay-qr-mount { width: 150px; height: 150px; border-radius: 12px; }
 .studio-overlay-card.ff-alertcard .studio-overlay-name { font-size: 16px; margin-top: 4px; }
-.studio-overlay-card.ff-alertcard .studio-overlay-subtext { display: block; font-size: 11px; color: rgba(255,255,255,0.55); margin-top: 2px; }
+.studio-overlay-card.ff-alertcard .studio-overlay-subtext { display: block; font-size: 12px; color: rgba(255,255,255,0.92); margin-top: 2px; }
 
 /* Hide subtext by default — shown only on forms that support it */
 .studio-overlay-subtext {
-  font-size: 10px; color: rgba(255,255,255,0.5);
+  font-size: 12px; color: rgba(255,255,255,0.92);
   font-family: var(--font-mono); letter-spacing: 0.5px;
   margin-bottom: 4px; display: none;
 }
@@ -1405,7 +1405,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 .ff-tile-label {
-  font-size: 9px; font-family: var(--font-mono);
+  font-size: 12px; font-family: var(--font-mono);
   letter-spacing: 0.8px; text-transform: uppercase; color: var(--text-3);
 }
 .ff-tile.active .ff-tile-label { color: var(--accent); }
@@ -1487,7 +1487,7 @@ input[type="range"]::-webkit-slider-thumb {
   background: var(--surface2); border: 1px dashed var(--border-hi);
   border-radius: var(--r-md); padding: 10px 14px;
   cursor: pointer; color: var(--text-3);
-  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.8px; text-transform: uppercase;
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.8px; text-transform: uppercase;
   display: flex; align-items: center; justify-content: center; gap: 8px;
   transition: all 0.15s;
 }
@@ -1496,7 +1496,7 @@ input[type="range"]::-webkit-slider-thumb {
 .ff-custom-icon { font-size: 13px; }
 
 .ff-custom-badge {
-  font-size: 8px; letter-spacing: 1px;
+  font-size: 12px; letter-spacing: 1px;
   background: var(--surface3); color: var(--text-3);
   padding: 2px 6px; border-radius: 10px; border: 1px solid var(--border);
 }
@@ -1531,7 +1531,7 @@ input[type="range"]::-webkit-slider-thumb {
   display: inline-block;
   background: var(--accent-dim); border: 1px solid rgba(247,147,26,0.3);
   color: var(--accent); font-family: var(--font-mono);
-  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
   padding: 6px 16px; border-radius: 20px;
 }
 
@@ -1544,11 +1544,11 @@ input[type="range"]::-webkit-slider-thumb {
   display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
 }
 .dfm-dot { width: 6px; height: 6px; border-radius: 50%; background: #c9963a; flex-shrink: 0; animation: pulse 2s infinite; }
-.dfm-label { font-size: 10px; font-family: var(--font-mono); letter-spacing: 2px; text-transform: uppercase; color: #c9963a; flex-shrink: 0; }
+.dfm-label { font-size: 12px; font-family: var(--font-mono); letter-spacing: 2px; text-transform: uppercase; color: #dcb264; flex-shrink: 0; }
 .dfm-divider { width: 1px; height: 14px; background: rgba(201,150,58,0.25); flex-shrink: 0; }
 .dfm-tag { font-size: 12px; font-weight: 600; color: #f0e8d0; letter-spacing: -0.2px; flex: 1; min-width: 0; }
-.dfm-cta { font-size: 11px; font-family: var(--font-mono); letter-spacing: 1px; text-transform: uppercase; font-weight: 700; color: #c9963a; text-decoration: none; border: 1px solid rgba(201,150,58,0.35); padding: 5px 12px; border-radius: var(--r-sm); transition: all 0.15s; flex-shrink: 0; white-space: nowrap; }
-.dfm-cta:hover { background: rgba(201,150,58,0.1); border-color: #c9963a; }
+.dfm-cta { font-size: 12px; font-family: var(--font-mono); letter-spacing: 1px; text-transform: uppercase; font-weight: 700; color: #dcb264; text-decoration: none; border: 1px solid rgba(201,150,58,0.35); padding: 5px 12px; border-radius: var(--r-sm); transition: all 0.15s; flex-shrink: 0; white-space: nowrap; }
+.dfm-cta:hover { background: rgba(201,150,58,0.1); border-color: #dcb264; }
 </style>
 </head>
 <body>
@@ -1571,9 +1571,9 @@ input[type="range"]::-webkit-slider-thumb {
     </div>
     <div class="header-right">
       <span class="version-pill">v2.6.1</span>
-      <a href="./privacy.html" class="header-cta" style="font-size:11px;padding:6px 12px;">Privacy</a>
-      <a href="./terms.html"   class="header-cta" style="font-size:11px;padding:6px 12px;">Terms</a>
-      <a href="./widget/" class="header-cta" style="font-size:11px;padding:6px 12px;color:var(--accent);border-color:var(--accent);">Embed Widget →</a>
+      <a href="./privacy.html" class="header-cta" style="font-size:12px;padding:6px 12px;">Privacy</a>
+      <a href="./terms.html"   class="header-cta" style="font-size:12px;padding:6px 12px;">Terms</a>
+      <a href="./widget/" class="header-cta" style="font-size:12px;padding:6px 12px;color:var(--accent);border-color:var(--accent);">Embed Widget →</a>
       <a href="#top" class="header-cta" onclick="switchView('overlay');return false;">Overlay Studio →</a>
     </div>
   </header>
@@ -1764,7 +1764,7 @@ input[type="range"]::-webkit-slider-thumb {
         <div class="logo-load-status" id="logo-load-status" style="display:none;"></div>
         <div class="upload-zone" id="upload-zone" onclick="triggerUpload()">
           <div class="upload-icon">↑</div>
-          <div class="upload-text">Click to upload<br><span style="font-size:10px;opacity:0.6;">PNG, JPG, SVG — any size</span></div>
+          <div class="upload-text">Click to upload<br><span style="font-size:12px;">PNG, JPG, SVG — any size</span></div>
           <input type="file" id="file-input" accept="image/*" onchange="onFileSelected(event)">
         </div>
         <div class="image-preview-wrap" id="image-preview-wrap">
@@ -1860,8 +1860,8 @@ input[type="range"]::-webkit-slider-thumb {
             <input class="input" type="text" id="router-url-input"
               placeholder="https://yoursite.com/tip.html"
               maxlength="300" autocomplete="off" spellcheck="false"
-              oninput="onRouterURLInput()" style="font-size:11px;">
-            <button class="btn btn-secondary" id="btn-router-qr" onclick="generateRouterQR()" style="flex-shrink:0;white-space:nowrap;font-size:10px;padding:11px 12px;" disabled>QR</button>
+              oninput="onRouterURLInput()" style="font-size:12px;">
+            <button class="btn btn-secondary" id="btn-router-qr" onclick="generateRouterQR()" style="flex-shrink:0;white-space:nowrap;font-size:12px;padding:11px 12px;" disabled>QR</button>
           </div>
           <div class="router-url-status" id="router-url-status"></div>
         </div>
@@ -2011,7 +2011,7 @@ input[type="range"]::-webkit-slider-thumb {
             <button class="btn btn-primary"   id="popup-router-btn"     onclick="downloadRouterPage()" disabled>↓ Router Page</button>
             <button class="btn btn-secondary" id="popup-router-preview" onclick="previewRouterPage()"  disabled>↗ Preview</button>
           </div>
-          <div style="font-size:10px;font-family:var(--font-mono);color:var(--text-3);margin-top:8px;line-height:1.6;">
+          <div style="font-size:12px;font-family:var(--font-mono);color:var(--text-3);margin-top:8px;line-height:1.6;">
             Download → host anywhere → paste URL above → permanent QR.
           </div>
           <div class="field" style="margin-top:12px;">
@@ -2133,7 +2133,7 @@ input[type="range"]::-webkit-slider-thumb {
             <div class="tex-btn tex-preview-grid"          data-tex="grid"   onclick="selectTexture(this)" title="Signal Grid"></div>
             <div class="tex-btn tex-preview-noise"         data-tex="noise"  onclick="selectTexture(this)" title="Film Grain"></div>
           </div>
-          <div id="tex-name" style="font-size:10px;font-family:var(--font-mono);color:var(--text-3);margin-top:8px;letter-spacing:1px;">INDUSTRIAL HAZARD</div>
+          <div id="tex-name" style="font-size:12px;font-family:var(--font-mono);color:var(--text-3);margin-top:8px;letter-spacing:1px;">INDUSTRIAL HAZARD</div>
         </div>
 
         <!-- Color Pickers -->
@@ -2168,15 +2168,15 @@ input[type="range"]::-webkit-slider-thumb {
           <div class="card-label">surface controls</div>
           <div class="opacity-row">
             <div class="opacity-header">
-              <span style="font-size:11px;color:var(--text-2);">Background opacity</span>
-              <span style="font-size:11px;font-family:var(--font-mono);color:var(--accent);" id="studio-opacity-val">85%</span>
+              <span style="font-size:12px;color:var(--text-2);">Background opacity</span>
+              <span style="font-size:12px;font-family:var(--font-mono);color:var(--accent);" id="studio-opacity-val">85%</span>
             </div>
             <input type="range" id="studio-opacity" min="10" max="100" value="85" oninput="onStudioChange()">
           </div>
           <div class="opacity-row" style="margin-top:14px;">
             <div class="opacity-header">
-              <span style="font-size:11px;color:var(--text-2);">Texture angle</span>
-              <span style="font-size:11px;font-family:var(--font-mono);color:var(--accent);" id="studio-angle-val">45°</span>
+              <span style="font-size:12px;color:var(--text-2);">Texture angle</span>
+              <span style="font-size:12px;font-family:var(--font-mono);color:var(--accent);" id="studio-angle-val">45°</span>
             </div>
             <input type="range" id="studio-angle" min="0" max="180" value="45" oninput="onStudioChange()">
           </div>
@@ -2185,12 +2185,12 @@ input[type="range"]::-webkit-slider-thumb {
         <!-- QR Source -->
         <div class="card">
           <div class="card-label">qr source</div>
-          <div style="font-size:11px;color:var(--text-3);line-height:1.5;margin-bottom:12px;">Uses the single QR you built in the <strong style="color:var(--text-2);">QR Code</strong> tool, or your full multi-payment router.</div>
+          <div style="font-size:12px;color:var(--text-3);line-height:1.5;margin-bottom:12px;">Uses the single QR you built in the <strong style="color:var(--text-2);">QR Code</strong> tool, or your full multi-payment router.</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-            <button class="btn btn-secondary" id="studio-qr-single" onclick="setStudioQRMode('single')" style="font-size:10px;">Current QR</button>
-            <button class="btn btn-secondary" id="studio-qr-router" onclick="setStudioQRMode('router')" style="font-size:10px;">Router Page</button>
+            <button class="btn btn-secondary" id="studio-qr-single" onclick="setStudioQRMode('single')" style="font-size:12px;">Current QR</button>
+            <button class="btn btn-secondary" id="studio-qr-router" onclick="setStudioQRMode('router')" style="font-size:12px;">Router Page</button>
           </div>
-          <div style="font-size:10px;font-family:var(--font-mono);color:var(--text-3);margin-top:8px;" id="studio-qr-mode-label">MODE: CURRENT QR</div>
+          <div style="font-size:12px;font-family:var(--font-mono);color:var(--text-3);margin-top:8px;" id="studio-qr-mode-label">MODE: CURRENT QR</div>
         </div>
 
       </div><!-- /studio-controls -->
@@ -2202,7 +2202,7 @@ input[type="range"]::-webkit-slider-thumb {
           <div class="studio-preview-bg studio-bg-hazard" id="studio-bg"></div>
           <div class="studio-overlay-card" id="studio-card">
             <div class="studio-overlay-qr-mount" id="studio-qr-mount">
-              <span style="font-size:11px;color:#888;font-family:monospace;">Configure QR<br>above</span>
+              <span style="font-size:12px;color:#b6c4d2;font-family:monospace;">Configure QR<br>above</span>
             </div>
             <div class="studio-overlay-name" id="studio-name-preview">@yourchannel</div>
             <div class="studio-overlay-subtext" id="studio-subtext-preview">Twitch · YouTube · Kick</div>
@@ -2215,7 +2215,7 @@ input[type="range"]::-webkit-slider-thumb {
           <button class="btn btn-primary"   onclick="openOBSOverlay()">OBS Source</button>
           <button class="btn btn-secondary" onclick="exportStudioPNG()">Export PNG</button>
         </div>
-        <div style="margin-top:10px;font-size:10px;font-family:var(--font-mono);color:var(--text-3);line-height:1.6;">
+        <div style="margin-top:10px;font-size:12px;font-family:var(--font-mono);color:var(--text-3);line-height:1.6;">
           OBS Source opens a transparent window. Add as Browser Source in OBS — or use Window Capture. Export PNG for static use.
         </div>
       </div>
@@ -3171,7 +3171,7 @@ function buildRouterHTML(channelName) {
       'border:2px solid rgba(247,147,26,0.25);display:flex;align-items:center;justify-content:center;' +
       'font-size:26px;font-weight:800;color:#f7931a;margin:0 auto 14px;font-family:monospace;}' +
     '.cname{font-size:24px;font-weight:800;letter-spacing:-0.8px;text-align:center;margin-bottom:4px;}' +
-    '.csub{font-size:11px;color:#4a5a6a;text-align:center;letter-spacing:2px;text-transform:uppercase;font-family:monospace;margin-bottom:28px;}' +
+    '.csub{font-size:12px;color:#b6c4d2;text-align:center;letter-spacing:2px;text-transform:uppercase;font-family:monospace;margin-bottom:28px;}' +
     '.tip-btn{display:flex;align-items:center;gap:14px;padding:15px 16px;' +
       'background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);' +
       'border-radius:12px;color:#f0f4f8;text-decoration:none;margin-bottom:8px;' +
@@ -3180,10 +3180,10 @@ function buildRouterHTML(channelName) {
     '.tip-icon{font-size:20px;width:32px;text-align:center;flex-shrink:0;}' +
     '.tip-text{flex:1;display:flex;flex-direction:column;gap:1px;}' +
     '.tip-text strong{font-size:14px;font-weight:600;letter-spacing:-0.2px;}' +
-    '.tip-sub{font-size:10px;color:#3a4a5a;letter-spacing:1px;text-transform:uppercase;font-family:monospace;}' +
-    '.tip-arrow{color:#2a3a4a;font-size:14px;flex-shrink:0;}' +
-    '.footer{text-align:center;margin-top:24px;font-size:10px;color:#2a3a4a;letter-spacing:0.8px;font-family:monospace;}' +
-    '.footer a{color:#3a4a5a;text-decoration:none;}' +
+    '.tip-sub{font-size:12px;color:#b6c4d2;letter-spacing:1px;text-transform:uppercase;font-family:monospace;}' +
+    '.tip-arrow{color:#b6c4d2;font-size:14px;flex-shrink:0;}' +
+    '.footer{text-align:center;margin-top:24px;font-size:12px;color:#b6c4d2;letter-spacing:0.8px;font-family:monospace;}' +
+    '.footer a{color:#b6c4d2;text-decoration:none;}' +
     '</style></head><body>' +
     '<div class="wrap">' +
       '<div class="avatar">' + escHtml(initial) + '</div>' +
@@ -3848,7 +3848,7 @@ function updateStudioQR() {
   if (STUDIO.qrMode === 'router') {
     var active = POPUP_METHODS.filter(function(m) { return m.on && m.handle; });
     if (!active.length) {
-      mount.innerHTML = '<span style="font-size:10px;color:#888;font-family:monospace;text-align:center;line-height:1.4;">No methods<br>configured</span>';
+      mount.innerHTML = '<span style="font-size:12px;color:#b6c4d2;font-family:monospace;text-align:center;line-height:1.4;">No methods<br>configured</span>';
       return;
     }
     try {
@@ -3864,7 +3864,7 @@ function updateStudioQR() {
   // Single mode — mirror current QR canvas as img
   var canvas = document.getElementById('qr-canvas');
   if (!canvas || canvas.style.display === 'none') {
-    mount.innerHTML = '<span style="font-size:10px;color:#888;font-family:monospace;text-align:center;line-height:1.4;">Enter address<br>above</span>';
+    mount.innerHTML = '<span style="font-size:12px;color:#b6c4d2;font-family:monospace;text-align:center;line-height:1.4;">Enter address<br>above</span>';
     return;
   }
   mount.innerHTML = '';
@@ -3908,8 +3908,8 @@ function openOBSOverlay() {
   var qrSize  = qrSizes[form] || 80;
 
   // Sub/tagline line
-  var subLine  = sub ? '<div style="font-size:10px;color:rgba(255,255,255,0.5);letter-spacing:0.5px;margin-top:1px;">' + escHtmlStr(sub) + '</div>' : '';
-  var scanLine = '<div style="font-size:8px;color:rgba(255,255,255,0.35);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px;">SCAN TO SUPPORT</div>';
+  var subLine  = sub ? '<div style="font-size:12px;color:rgba(255,255,255,0.92);letter-spacing:0.5px;margin-top:1px;">' + escHtmlStr(sub) + '</div>' : '';
+  var scanLine = '<div style="font-size:12px;color:rgba(255,255,255,0.92);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px;">SCAN TO SUPPORT</div>';
   var bar      = '<div style="height:2px;background:' + accent + ';border-radius:2px;margin-top:6px;width:50px;"></div>';
   var nameTag  = '<div style="color:#fff;font-weight:700;letter-spacing:-0.3px;margin-bottom:1px;font-size:__FS__px;">' + escHtmlStr(name) + '</div>';
 
@@ -3923,7 +3923,7 @@ function openOBSOverlay() {
     cardCSS = 'position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.88);backdrop-filter:blur(16px);border-top:2px solid ' + accent + ';padding:12px 24px;display:flex;align-items:center;gap:16px;';
     innerHTML = '<div id="qr" style="width:' + qrSize + 'px;height:' + qrSize + 'px;background:#fff;border-radius:4px;flex-shrink:0;overflow:hidden;"></div>' +
       '<div><div style="color:#fff;font-size:18px;font-weight:800;letter-spacing:-0.5px;margin-bottom:2px;">' + escHtmlStr(name) + '</div>' +
-      (sub ? '<div style="font-size:12px;color:rgba(255,255,255,0.55);">' + escHtmlStr(sub) + '</div>' : '') + '</div>';
+      (sub ? '<div style="font-size:12px;color:rgba(255,255,255,0.92);">' + escHtmlStr(sub) + '</div>' : '') + '</div>';
   } else if (form === 'sticker') {
     cardCSS = 'position:absolute;bottom:24px;right:24px;background:rgba(0,0,0,0.82);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:16px;text-align:center;';
     innerHTML = '<div id="qr" style="width:' + qrSize + 'px;height:' + qrSize + 'px;background:#fff;border-radius:10px;margin:0 auto 10px;overflow:hidden;"></div>' +
@@ -3932,7 +3932,7 @@ function openOBSOverlay() {
     cardCSS = 'position:absolute;bottom:16px;right:16px;background:rgba(0,0,0,0.82);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:10px;text-align:center;';
     innerHTML = '<div id="qr" style="width:' + qrSize + 'px;height:' + qrSize + 'px;background:#fff;border-radius:6px;margin:0 auto 6px;overflow:hidden;"></div>' +
       nameTag.replace('__FS__', '9') +
-      '<div style="font-size:7px;color:rgba(255,255,255,0.35);letter-spacing:0.8px;text-transform:uppercase;">SCAN</div>' +
+      '<div style="font-size:12px;color:rgba(255,255,255,0.92);letter-spacing:0.8px;text-transform:uppercase;">SCAN</div>' +
       '<div style="height:2px;background:' + accent + ';border-radius:2px;margin:5px auto 0;width:32px;"></div>';
   } else if (form === 'sidepanel') {
     cardCSS = 'position:absolute;right:0;top:0;bottom:0;width:120px;background:rgba(0,0,0,0.82);backdrop-filter:blur(16px);border-left:1px solid rgba(255,255,255,0.1);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px 10px;';
