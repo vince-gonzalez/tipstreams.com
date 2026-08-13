@@ -885,12 +885,26 @@ input[type="number"] { -moz-appearance: textfield; }
 
 /* ============================================================ FOOTER */
 footer {
-  margin-top: 80px; padding-top: 28px; border-top: 1px solid var(--border);
+  /* The footer lives OUTSIDE .wrap, so it must repeat .wrap's geometry or it
+     runs edge-to-edge and clips its own first character. */
+  max-width: 1080px;
+  margin: 80px auto 0;
+  /* left padding clears the fixed .cb-toggle (18px + 44px) on narrow screens;
+     bottom padding keeps the disclaimer from sitting under it */
+  padding: 28px 24px 96px;
+  border-top: 1px solid var(--border);
   display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 10px;
+  flex-wrap: wrap; gap: 10px 24px;
+}
+@media (max-width: 760px) {
+  footer { padding-bottom: 76px; text-align: center; justify-content: center; }
 }
 .footer-left { font-size: 12px; color: var(--text-3); letter-spacing: 0.3px; }
-.footer-disclaimer { font-size: 12px; color: var(--text-3); flex-basis: 100%; order: 3; margin-top: 6px; line-height: 1.6; }
+.footer-disclaimer {
+  font-size: 12px; color: var(--text-3); flex-basis: 100%; order: 3;
+  margin-top: 10px; line-height: 1.7;
+  max-width: 68ch;   /* a readable measure -- 1080px of 12px text is a wall */
+}
 .footer-link { font-size: 12px; color: var(--text-3); text-decoration: none; font-family: var(--font-mono); transition: color 0.15s; }
 .footer-link:hover { color: var(--accent); }
 
@@ -2261,7 +2275,7 @@ input[type="range"]::-webkit-slider-thumb {
   <a href="./privacy.html" class="footer-link">Privacy &amp; Terms</a>
   <a href="https://opticquiz.com" class="footer-link" target="_blank" rel="noopener noreferrer">Color-vision tools ↗</a>
   <div class="footer-disclaimer">
-    TipStreams generates QR codes for informational purposes only. It does not process, hold, transmit, or facilitate cryptocurrency transactions. Users are solely responsible for compliance with all applicable laws. By using this site you confirm you are 18 or older and that cryptocurrency activity is legal in your jurisdiction. Ads served by Google AdSense. <a href="./privacy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a> · <a href="./terms.html" style="color:inherit;text-decoration:underline;">Terms of Service</a>.
+    TipStreams only generates QR codes — it never processes, holds, or transmits funds. You are responsible for your own addresses and for complying with local law, and confirm you are 18+ and that crypto is legal where you live. Ads by Google AdSense. <a href="./privacy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a> · <a href="./terms.html" style="color:inherit;text-decoration:underline;">Terms of Service</a>.
   </div>
 </footer>
 
