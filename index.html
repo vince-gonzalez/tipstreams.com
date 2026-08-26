@@ -3174,7 +3174,10 @@ function buildRouterHTML(channelName) {
 
   return '<!DOCTYPE html><html lang="en"><head>' +
     '<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">' +
-    '<title>Support ' + escHtml(name) + ' — TipStreams</title>' +
+    // Tag name split so this page's own source carries only ONE literal
+    // title element. A real parser ignores markup inside a script, but
+    // regex-based scrapers and preview bots grab the first match they see.
+    '<' + 'title>Support ' + escHtml(name) + ' — TipStreams<\/title>' +
     '<style>' +
     '*{box-sizing:border-box;margin:0;padding:0;}html{height:100%;}' +
     'body{background:#07090d;color:#f0f4f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;' +
